@@ -97,6 +97,21 @@ async function loadMonitor(){
   $("#monitorUpdated").textContent=state?.updated_at?"最后巡检："+new Date(state.updated_at).toLocaleString():"等待首次巡检";
   msg.textContent=state?"已读取自动巡检快照。网页变化需人工查看官方原文；只有带证据的记录才计为已核实。":"政策数据库已加载。请在 GitHub Actions 手动运行首次巡检以建立基线。";
   rows.innerHTML=policies.map(p=>{const s=byName[p.name]||{},v=p.verification?.status||"unverified",label=v==="verified"?"已核实":v==="needs_review"?"待复核":"未核实",reach=s.http_status>=200&&s.http_status<400?"可访问":s.http_status?"HTTP "+s.http_status:"未检查",checked=s.checked_at?new Date(s.checked_at).toLocaleString():"尚无记录";return '<tr><td><b>'+p.name+'</b><br><span style="color:var(--muted)">'+p.region+'</span></td><td>'+p.current_label+'</td><td><span class="status-pill '+(v==="verified"?"status-ok":"")+'">'+label+'</span></td><td>'+reach+'<br><span style="color:var(--muted)">'+checked+'</span></td><td><a class="official" href="'+p.evidence_url+'" target="_blank" rel="noopener noreferrer">官方来源 ↗</a></td></tr>'}).join("");
+  try{
+   const hr=await fetch("data/history/index.json",{cache:"no-store"});
+   if(hr.ok){
+    const manifest=await hr.json(),files=(manifest.files||[]).slice().reverse();let events=[];
+    for(const file of files){
+     const res=await fetch("data/history/"+file,{cache:"no-store"});
+     if(res.ok){const raw=await res.text();events=events.concat(raw.split("\n").filter(Boolean).map(line=>JSON.parse(line)))}
+    }
+    events.sort((a,b)=>b.recorded_at.localeCompare(a.recorded_at));
+    $("#historyRows").innerHTML=events.slice(0,12).map(e=>{
+     const q=e.quota||{},vals=["rpm","tpm","rpd","tpd","credits"].filter(k=>q[k]!==null&&q[k]!==undefined).map(k=>k.toUpperCase()+": "+q[k]);
+     return "<tr><td>"+new Date(e.recorded_at).toLocaleString()+"</td><td>"+e.platform_name+"</td><td>"+e.verification.status+"</td><td>"+(vals.join(" · ")||"未记录具体额度")+"</td></tr>"
+    }).join("")||'<tr><td colspan="4">暂无人工核实历史</td></tr>';
+   }
+  }catch(_){$("#historyRows").innerHTML='<tr><td colspan="4">历史记录暂不可用</td></tr>'}
  }catch(e){msg.textContent="无法加载政策数据库。若直接双击 index.html，请运行 python -m http.server 8000 后访问 http://localhost:8000。";rows.innerHTML='<tr><td colspan="5">请通过本地 HTTP 服务或 GitHub Pages 访问。</td></tr>'}
 }
 
