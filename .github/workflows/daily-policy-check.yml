@@ -31,6 +31,7 @@ jobs:
         id: monitor
         run: python scripts/check_sources.py
       - name: Commit monitoring state and report
+        id: snapshot_commit
         continue-on-error: true
         run: |
           git config user.name "github-actions[bot]"
@@ -51,7 +52,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 90
       - name: Open review issue when sources change or fail
-        if: steps.monitor.outputs.changed != '0' || steps.monitor.outputs.failures != '0' || steps.monitor.outcome == 'failure'
+        if: steps.monitor.outputs.changed != '0' || steps.monitor.outputs.failures != '0' || steps.monitor.outcome == 'failure' || steps.snapshot_commit.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
