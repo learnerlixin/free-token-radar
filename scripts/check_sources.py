@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Daily source availability and content-change monitor; not a quota scraper."""
-import hashlib, json, os, re, time
+import hashlib, json, os, re
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -39,7 +40,7 @@ def extract_candidates(body,ctype):
 def check(source):
     req=Request(source["url"],headers={"User-Agent":"FreeTokenRadar-PolicyMonitor/1.0","Accept":"text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8"})
     try:
-        with urlopen(req,timeout=20) as response:
+        with urlopen(req,timeout=12) as response:
             body=response.read(2500001)[:2500000]; ctype=response.headers.get("Content-Type","")
             return {"http_status":response.status,"final_url":response.geturl(),"content_type":ctype,"sha256":digest(body,ctype),"candidate_evidence":extract_candidates(body,ctype),"checked_at":datetime.now(timezone.utc).isoformat()}
     except HTTPError as exc: return {"http_status":exc.code,"error":f"HTTP {exc.code}","checked_at":datetime.now(timezone.utc).isoformat()}
@@ -48,14 +49,15 @@ def main():
     config=json.loads(SOURCE_FILE.read_text(encoding="utf-8"))
     old=json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {"sources":{}}
     previous=old.get("sources",{}); state={}; changed=[]; failures=[]; baseline=[]
-    for index,source in enumerate(config["sources"]):
-        name=source["name"]; current=check(source); before=previous.get(name,{})
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        results=list(pool.map(check,config["sources"]))
+    for source,current in zip(config["sources"],results):
+        name=source["name"]; before=previous.get(name,{})
         has_change=bool(current.get("sha256") and before.get("sha256") and current["sha256"]!=before["sha256"])
         if has_change: changed.append((name,source["url"],before["sha256"],current["sha256"]))
         elif current.get("sha256") and not before.get("sha256"): baseline.append(name)
         if not current.get("sha256"): failures.append((name,source["url"],current.get("http_status"),current.get("error","Unknown error")))
         state[name]={**current,"url":source["url"],"change_detected":has_change}
-        if index<len(config["sources"])-1: time.sleep(0.8)
     now=datetime.now(timezone.utc).isoformat()
     STATE_FILE.parent.mkdir(parents=True,exist_ok=True)
     STATE_FILE.write_text(json.dumps({"schema_version":1,"updated_at":now,"sources":state},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
