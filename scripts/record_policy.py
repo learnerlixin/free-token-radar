@@ -27,7 +27,7 @@ def main():
     item["verification"]={"status":a.status,"verified_at":now if a.status=="verified" else None,"verified_by":a.verified_by if a.status=="verified" else None}
     item["evidence"]={"excerpt":a.excerpt.strip(),"checked_at":now,"source_url":a.evidence_url}
     doc["updated_at"]=now; DATA.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    HISTORY.mkdir(parents=True,exist_ok=True); path=HISTORY/(now[:7]+".jsonl")
+    HISTORY.mkdir(parents=True,exist_ok=True); path=HISTORY/(now[:7]+".jsonl")\n    manifest_path=HISTORY/"index.json"\n    manifest=json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {"schema_version":1,"files":[]}\n    month_file=path.name\n    if month_file not in manifest["files"]: manifest["files"].append(month_file); manifest["files"].sort()\n    manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
     snapshot={"recorded_at":now,"platform_id":item["id"],"platform_name":item["name"],"verification":item["verification"],"quota":item["quota"],"evidence":item["evidence"]}
     with path.open("a",encoding="utf-8") as f: f.write(json.dumps(snapshot,ensure_ascii=False)+"\n")
     print(f"Recorded {item[chr(110)+chr(97)+chr(109)+chr(101)]}: {path.relative_to(ROOT)}")
