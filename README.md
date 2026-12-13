@@ -1,58 +1,55 @@
 # FreeToken Radar · 全球 AI 免费额度雷达
 
-一个纯静态、无需后端的国内外 AI API 免费额度目录。使用原生 HTML / CSS / JavaScript，可本地直接打开，也可部署到 GitHub Pages。
+纯静态国内外 AI API 免费权益目录，支持本地运行和 GitHub Pages 部署。
 
 ## 功能
-
-- 收录国内外 AI 平台，支持搜索、地区筛选、权益类型筛选和排序。
-- 区分免费 API、免费模型、试用/赠金、有限免费权益，以及网页端免费但 API 另行计费的情况。
-- 每个平台链接到官方控制台或官方文档。
-- 响应式布局，适配桌面和手机；无第三方运行时依赖。
+- 34 家国内外 AI 平台，支持搜索、地区/权益筛选和排序。
+- 区分免费 API、免费模型、试用赠金、需核实权益和无常驻免费 API。
+- 结构化政策数据库，包含 RPM、TPM、RPD、TPD、赠金、有效期、模型/地区范围、账号条件和证据字段。
+- 页面监控仪表盘展示核实状态、来源可访问性和最近巡检时间。
+- 每日官方来源巡检、SHA-256 内容指纹、异常报告和 GitHub Issue 复核提醒。
+- 人工核实记录工具，按月保存历史快照。
+- 无第三方前端运行依赖。
 
 ## 本地运行
-
-下载或克隆仓库后，直接用浏览器打开 `index.html` 即可。也可以在项目目录运行：
+在项目目录运行：
 
 ```bash
 python -m http.server 8000
 ```
 
-然后访问 http://localhost:8000 。
+访问 http://localhost:8000 。由于监控面板需要读取 JSON 文件，建议使用 HTTP 服务，而不是双击打开 HTML。
 
-## 部署到 GitHub Pages
+## GitHub Pages
+在仓库 Settings → Pages 中选择 Deploy from a branch，分支选 `main`，目录选 `/(root)`。
 
-1. 打开仓库 **Settings → Pages**。
-2. 在 **Build and deployment** 中选择 **Deploy from a branch**。
-3. Branch 选择 `main`，目录选择 `/(root)`，保存。
-4. 等待 GitHub Pages 发布完成，访问页面中显示的站点地址。
+## 自动巡检
+GitHub Actions 工作流 `.github/workflows/daily-policy-check.yml` 默认每天 UTC 01:30 运行，也支持手动触发。它检查 34 个官方来源，记录访问状态和页面内容指纹；变化或异常会生成报告并创建复核 Issue。
 
-## 每日自动巡检
+**监控边界：**网页变化不等于免费额度变化；HTTP 成功也不等于免费权益有效。当前自动程序不将网页任意数字直接当作 RPM/TPM 等额度。政策数据只有在官方证据核对后，才能标记为 verified。当前 34 条初始数据均为 unverified，不能把目录分类当作实时承诺。
 
-仓库新增 GitHub Actions 工作流：`.github/workflows/daily-policy-check.yml`。默认每天 UTC 01:30 执行，也可以在 Actions 页面手动触发。
+## 记录人工核实
+例如：
 
-- `data/sources.json`：34 个平台对应的官方文档、定价或控制台来源。
-- `scripts/check_sources.py`：使用 Python 标准库检查来源可访问性，并为页面可见文本生成 SHA-256 指纹。
-- `data/monitor-state.json`：每次运行保存的来源状态与指纹。
-- `reports/latest.md`：最近一次巡检报告。
-- 首次运行建立基线；后续发现内容变化或访问失败时，自动创建 GitHub Issue，提示人工复核；已有未关闭复核 Issue 时不会重复创建。
+```bash
+python scripts/record_policy.py --id google-ai-studio --status verified --evidence-url https://ai.google.dev/gemini-api/docs/rate-limits --excerpt "粘贴官方文档中有关免费层级与限制的简短原文" --rpm 15 --tpm 1000000
+```
 
-**准确性边界：**这是来源变化检测器，不是自动额度识别器。页面变化可能来自公告、导航或样式调整，不等于免费额度变化；HTTP 访问成功也不代表免费权益仍然有效。系统不会自动推断或改写 RPM / TPM / RPD / TPD 数值。必须核对官方原文后，才能人工更新权益描述和额度数据。
+仅传入实际核实的字段；未知值保持 null。记录工具会更新 `data/policies.json` 并追加 `data/history/YYYY-MM.jsonl`。参数说明可查看 `data/history/README.md`。
 
-## 如何更新平台
+## 数据校验
+运行 `python scripts/validate_data.py` 检查平台条数、来源对应关系、重复 ID、额度负值和已核实记录的证据完整性。
 
-当前网站展示数据仍位于 `index.html` 的 `platforms` 数组。每条记录包含：
-
-- `name`：平台名称
-- `short`：卡片标识
-- `region`：国内 / 海外
-- `kind`：free / trial / limited / none
-- `type`：权益类型说明
-- `desc`：政策摘要
-- `tags`：检索标签
-- `url`：官方入口
-
-监控来源独立维护在 `data/sources.json`。建议调整权益分类前先核对官方定价、速率限制、有效期、地区和账号资格。
+## 目录
+- `index.html`：静态网站
+- `data/sources.json`：官方来源登记
+- `data/policies.json`：结构化免费政策/额度数据库
+- `data/monitor-state.json`：自动巡检状态（首次运行后生成）
+- `data/history/`：按月保存的核实历史
+- `scripts/check_sources.py`：每日来源监控
+- `scripts/record_policy.py`：人工核实和历史记录
+- `scripts/validate_data.py`：数据校验
+- `reports/latest.md`：最近巡检报告
 
 ## 免责声明
-
-FreeToken Radar 是非官方信息索引，与所列平台没有隶属或背书关系。商标和产品名称归各自权利人所有。额度和政策以平台官方实时信息为准。
+FreeToken Radar 是非官方信息索引，与所列平台无隶属或背书关系。平台政策可能随地区、账号、模型和时间变化；使用前请核对官方实时信息。
