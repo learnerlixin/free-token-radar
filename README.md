@@ -53,3 +53,5 @@ python scripts/record_policy.py --id google-ai-studio --status verified --eviden
 
 ## 免责声明
 FreeToken Radar 是非官方信息索引，与所列平台无隶属或背书关系。平台政策可能随地区、账号、模型和时间变化；使用前请核对官方实时信息。
+
+<!-- policy monitor workflow bootstrap -->
