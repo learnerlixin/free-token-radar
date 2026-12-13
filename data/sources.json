@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "description": "Official sources; content changes trigger review, not automatic quota conclusions.",
+  "sources": [
+    {
+      "name": "阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "智谱 BigModel",
+      "url": "https://open.bigmodel.cn/dev/api",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "月之暗面 Kimi",
+      "url": "https://platform.moonshot.cn/docs",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "火山方舟",
+      "url": "https://www.volcengine.com/docs/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "MiniMax",
+      "url": "https://platform.minimaxi.com/document/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "腾讯混元",
+      "url": "https://cloud.tencent.com/document/product/1729",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "百度千帆",
+      "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "讯飞星火",
+      "url": "https://www.xfyun.cn/doc/spark/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "硅基流动",
+      "url": "https://docs.siliconflow.cn/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "魔搭 ModelScope",
+      "url": "https://www.modelscope.cn/docs",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "华为云盘古",
+      "url": "https://support.huaweicloud.com/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Google AI Studio",
+      "url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "GroqCloud",
+      "url": "https://console.groq.com/docs/rate-limits",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai/docs/limits",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Cloudflare Workers AI",
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/docs/inference-providers/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "GitHub Models",
+      "url": "https://docs.github.com/en/github-models",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "NVIDIA NIM",
+      "url": "https://docs.nvidia.com/nim/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://docs.mistral.ai/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Cohere",
+      "url": "https://docs.cohere.com/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://platform.openai.com/docs/pricing",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Together AI",
+      "url": "https://docs.together.ai/docs/rate-limits",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Fireworks AI",
+      "url": "https://docs.fireworks.ai/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "SambaNova Cloud",
+      "url": "https://docs.sambanova.ai/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "AWS Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Azure AI Foundry",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Replicate",
+      "url": "https://replicate.com/pricing",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "DeepInfra",
+      "url": "https://deepinfra.com/docs",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Novita AI",
+      "url": "https://novita.ai/docs",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "AI21 Labs",
+      "url": "https://docs.ai21.com/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Perplexity",
+      "url": "https://docs.perplexity.ai/",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    },
+    {
+      "name": "Lepton AI",
+      "url": "https://www.lepton.ai/docs",
+      "check": "content_hash",
+      "review_policy": "Any content change requires human review; reachability does not prove a free tier is active."
+    }
+  ]
+}
