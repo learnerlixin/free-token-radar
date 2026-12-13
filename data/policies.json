@@ -9,7 +9,7 @@
   },
   "policy": [
     {
-      "id": "platform",
+      "id": "platform-cn-01",
       "name": "阿里云百炼",
       "region": "国内",
       "current_label": "试用 / 赠金",
@@ -141,7 +141,7 @@
       "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
     },
     {
-      "id": "platform",
+      "id": "platform-cn-05",
       "name": "火山方舟",
       "region": "国内",
       "current_label": "试用 / 赠金",
@@ -207,7 +207,7 @@
       "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
     },
     {
-      "id": "platform",
+      "id": "platform-cn-07",
       "name": "腾讯混元",
       "region": "国内",
       "current_label": "试用 / 赠金",
@@ -240,7 +240,7 @@
       "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
     },
     {
-      "id": "platform",
+      "id": "platform-cn-08",
       "name": "百度千帆",
       "region": "国内",
       "current_label": "试用 / 赠金",
@@ -273,7 +273,7 @@
       "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
     },
     {
-      "id": "platform",
+      "id": "platform-cn-09",
       "name": "讯飞星火",
       "region": "国内",
       "current_label": "免费权益需核实",
@@ -306,7 +306,7 @@
       "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
     },
     {
-      "id": "platform",
+      "id": "platform-cn-10",
       "name": "硅基流动",
       "region": "国内",
       "current_label": "免费模型 / 活动权益",
@@ -372,7 +372,7 @@
       "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
     },
     {
-      "id": "platform",
+      "id": "platform-cn-12",
       "name": "华为云盘古",
       "region": "国内",
       "current_label": "试用 / 赠金",
