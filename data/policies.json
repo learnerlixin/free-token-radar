@@ -1,0 +1,1134 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "units": {
+    "rpm": "requests per minute",
+    "tpm": "tokens per minute",
+    "rpd": "requests per day",
+    "tpd": "tokens per day"
+  },
+  "policy": [
+    {
+      "id": "platform",
+      "name": "阿里云百炼",
+      "region": "国内",
+      "current_label": "试用 / 赠金",
+      "classification": "trial",
+      "official_url": "https://bailian.console.aliyun.com/",
+      "evidence_url": "https://help.aliyun.com/zh/model-studio/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://help.aliyun.com/zh/model-studio/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "region": "国内",
+      "current_label": "无常驻免费 API",
+      "classification": "none",
+      "official_url": "https://platform.deepseek.com/",
+      "evidence_url": "https://api-docs.deepseek.com/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://api-docs.deepseek.com/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "bigmodel",
+      "name": "智谱 BigModel",
+      "region": "国内",
+      "current_label": "免费权益需核实",
+      "classification": "limited",
+      "official_url": "https://open.bigmodel.cn/",
+      "evidence_url": "https://open.bigmodel.cn/dev/api",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://open.bigmodel.cn/dev/api"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "kimi",
+      "name": "月之暗面 Kimi",
+      "region": "国内",
+      "current_label": "无常驻免费 API",
+      "classification": "none",
+      "official_url": "https://platform.moonshot.cn/",
+      "evidence_url": "https://platform.moonshot.cn/docs",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://platform.moonshot.cn/docs"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "platform",
+      "name": "火山方舟",
+      "region": "国内",
+      "current_label": "试用 / 赠金",
+      "classification": "trial",
+      "official_url": "https://console.volcengine.com/ark",
+      "evidence_url": "https://www.volcengine.com/docs/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://www.volcengine.com/docs/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "region": "国内",
+      "current_label": "免费权益需核实",
+      "classification": "limited",
+      "official_url": "https://platform.minimaxi.com/",
+      "evidence_url": "https://platform.minimaxi.com/document/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://platform.minimaxi.com/document/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "platform",
+      "name": "腾讯混元",
+      "region": "国内",
+      "current_label": "试用 / 赠金",
+      "classification": "trial",
+      "official_url": "https://cloud.tencent.com/product/hunyuan",
+      "evidence_url": "https://cloud.tencent.com/document/product/1729",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://cloud.tencent.com/document/product/1729"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "platform",
+      "name": "百度千帆",
+      "region": "国内",
+      "current_label": "试用 / 赠金",
+      "classification": "trial",
+      "official_url": "https://cloud.baidu.com/product/wenxinworkshop",
+      "evidence_url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "platform",
+      "name": "讯飞星火",
+      "region": "国内",
+      "current_label": "免费权益需核实",
+      "classification": "limited",
+      "official_url": "https://www.xfyun.cn/",
+      "evidence_url": "https://www.xfyun.cn/doc/spark/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://www.xfyun.cn/doc/spark/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "platform",
+      "name": "硅基流动",
+      "region": "国内",
+      "current_label": "免费模型 / 活动权益",
+      "classification": "limited",
+      "official_url": "https://siliconflow.cn/",
+      "evidence_url": "https://docs.siliconflow.cn/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.siliconflow.cn/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "modelscope",
+      "name": "魔搭 ModelScope",
+      "region": "国内",
+      "current_label": "免费模型 / 体验",
+      "classification": "limited",
+      "official_url": "https://www.modelscope.cn/",
+      "evidence_url": "https://www.modelscope.cn/docs",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://www.modelscope.cn/docs"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "platform",
+      "name": "华为云盘古",
+      "region": "国内",
+      "current_label": "试用 / 赠金",
+      "classification": "trial",
+      "official_url": "https://www.huaweicloud.com/",
+      "evidence_url": "https://support.huaweicloud.com/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://support.huaweicloud.com/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "google-ai-studio",
+      "name": "Google AI Studio",
+      "region": "海外",
+      "current_label": "免费 API（有配额）",
+      "classification": "free",
+      "official_url": "https://aistudio.google.com/",
+      "evidence_url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "groqcloud",
+      "name": "GroqCloud",
+      "region": "海外",
+      "current_label": "免费 API（有配额）",
+      "classification": "free",
+      "official_url": "https://console.groq.com/",
+      "evidence_url": "https://console.groq.com/docs/rate-limits",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://console.groq.com/docs/rate-limits"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "region": "海外",
+      "current_label": "免费模型（有限额）",
+      "classification": "free",
+      "official_url": "https://openrouter.ai/models",
+      "evidence_url": "https://openrouter.ai/docs/limits",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://openrouter.ai/docs/limits"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "region": "海外",
+      "current_label": "免费额度（有上限）",
+      "classification": "free",
+      "official_url": "https://developers.cloudflare.com/workers-ai/",
+      "evidence_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "region": "海外",
+      "current_label": "有限免费额度",
+      "classification": "limited",
+      "official_url": "https://huggingface.co/docs/inference-providers/",
+      "evidence_url": "https://huggingface.co/docs/inference-providers/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://huggingface.co/docs/inference-providers/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "github-models",
+      "name": "GitHub Models",
+      "region": "海外",
+      "current_label": "免费开发者额度（有上限）",
+      "classification": "free",
+      "official_url": "https://github.com/marketplace/models",
+      "evidence_url": "https://docs.github.com/en/github-models",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.github.com/en/github-models"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "region": "海外",
+      "current_label": "试用 / 开发者额度",
+      "classification": "trial",
+      "official_url": "https://build.nvidia.com/",
+      "evidence_url": "https://docs.nvidia.com/nim/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.nvidia.com/nim/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "mistral-ai",
+      "name": "Mistral AI",
+      "region": "海外",
+      "current_label": "免费试用需核实",
+      "classification": "limited",
+      "official_url": "https://console.mistral.ai/",
+      "evidence_url": "https://docs.mistral.ai/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.mistral.ai/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "region": "海外",
+      "current_label": "试用 / 开发者密钥",
+      "classification": "limited",
+      "official_url": "https://dashboard.cohere.com/",
+      "evidence_url": "https://docs.cohere.com/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.cohere.com/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "region": "海外",
+      "current_label": "无常驻免费 API",
+      "classification": "none",
+      "official_url": "https://platform.openai.com/",
+      "evidence_url": "https://platform.openai.com/docs/pricing",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://platform.openai.com/docs/pricing"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "region": "海外",
+      "current_label": "无常驻免费 API",
+      "classification": "none",
+      "official_url": "https://console.anthropic.com/",
+      "evidence_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "region": "海外",
+      "current_label": "试用 / 赠金需核实",
+      "classification": "trial",
+      "official_url": "https://www.together.ai/",
+      "evidence_url": "https://docs.together.ai/docs/rate-limits",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.together.ai/docs/rate-limits"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "fireworks-ai",
+      "name": "Fireworks AI",
+      "region": "海外",
+      "current_label": "试用 / 赠金需核实",
+      "classification": "trial",
+      "official_url": "https://fireworks.ai/",
+      "evidence_url": "https://docs.fireworks.ai/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.fireworks.ai/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "sambanova-cloud",
+      "name": "SambaNova Cloud",
+      "region": "海外",
+      "current_label": "免费体验需核实",
+      "classification": "limited",
+      "official_url": "https://cloud.sambanova.ai/",
+      "evidence_url": "https://docs.sambanova.ai/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.sambanova.ai/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "aws-bedrock",
+      "name": "AWS Bedrock",
+      "region": "海外",
+      "current_label": "按服务计费 / 试用因地区而异",
+      "classification": "none",
+      "official_url": "https://aws.amazon.com/bedrock/",
+      "evidence_url": "https://docs.aws.amazon.com/bedrock/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.aws.amazon.com/bedrock/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "azure-ai-foundry",
+      "name": "Azure AI Foundry",
+      "region": "海外",
+      "current_label": "试用 / 云赠金",
+      "classification": "trial",
+      "official_url": "https://ai.azure.com/",
+      "evidence_url": "https://learn.microsoft.com/en-us/azure/ai-foundry/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://learn.microsoft.com/en-us/azure/ai-foundry/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "region": "海外",
+      "current_label": "无常驻免费 API",
+      "classification": "none",
+      "official_url": "https://replicate.com/",
+      "evidence_url": "https://replicate.com/pricing",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://replicate.com/pricing"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "region": "海外",
+      "current_label": "免费额度需核实",
+      "classification": "limited",
+      "official_url": "https://deepinfra.com/",
+      "evidence_url": "https://deepinfra.com/docs",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://deepinfra.com/docs"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "novita-ai",
+      "name": "Novita AI",
+      "region": "海外",
+      "current_label": "试用 / 赠金需核实",
+      "classification": "trial",
+      "official_url": "https://novita.ai/",
+      "evidence_url": "https://novita.ai/docs",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://novita.ai/docs"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "ai21-labs",
+      "name": "AI21 Labs",
+      "region": "海外",
+      "current_label": "开发者试用需核实",
+      "classification": "limited",
+      "official_url": "https://studio.ai21.com/",
+      "evidence_url": "https://docs.ai21.com/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.ai21.com/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "region": "海外",
+      "current_label": "网页免费版不等于 API 免费",
+      "classification": "none",
+      "official_url": "https://docs.perplexity.ai/",
+      "evidence_url": "https://docs.perplexity.ai/",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://docs.perplexity.ai/"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    },
+    {
+      "id": "lepton-ai",
+      "name": "Lepton AI",
+      "region": "海外",
+      "current_label": "免费权益需核实",
+      "classification": "limited",
+      "official_url": "https://www.lepton.ai/",
+      "evidence_url": "https://www.lepton.ai/docs",
+      "verification": {
+        "status": "unverified",
+        "verified_at": null,
+        "verified_by": null
+      },
+      "quota": {
+        "rpm": null,
+        "tpm": null,
+        "rpd": null,
+        "tpd": null,
+        "monthly_tokens": null,
+        "credits": null,
+        "currency": null,
+        "credit_expiry": null,
+        "model_scope": null,
+        "region_scope": null,
+        "account_requirements": null
+      },
+      "evidence": {
+        "excerpt": null,
+        "checked_at": null,
+        "source_url": "https://www.lepton.ai/docs"
+      },
+      "notes": "尚未逐项核实具体额度；不得将网页端免费权益等同 API 免费。"
+    }
+  ]
+}
