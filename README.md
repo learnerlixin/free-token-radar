@@ -20,6 +20,9 @@ python -m http.server 8000
 
 访问 http://localhost:8000 。由于监控面板需要读取 JSON 文件，建议使用 HTTP 服务，而不是双击打开 HTML。
 
+
+如果 Actions 可以运行但无法把监测快照提交回仓库，请在 **Settings → Actions → General → Workflow permissions** 中允许 **Read and write permissions**。若仓库规则禁止 Actions 推送到 `main`，请允许该工作流写入，或从 Actions 下载 90 天有效的监测快照 artifact。
+
 ## GitHub Pages
 在仓库 Settings → Pages 中选择 Deploy from a branch，分支选 `main`，目录选 `/(root)`。
 
