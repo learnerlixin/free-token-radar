@@ -1,0 +1,46 @@
+name: Daily official policy source check
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: daily-policy-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check official source pages
+        id: monitor
+        run: python scripts/check_sources.py
+      - name: Commit monitoring state and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/monitor-state.json reports/latest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update daily source monitoring snapshot"
+            git push
+          fi
+      - name: Open review issue when sources change or fail
+        if: steps.monitor.outputs.changed != '0' || steps.monitor.outputs.failures != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="[FreeToken Radar] Official source changes / availability review"
+          EXISTING="$(gh issue list --state open --search "$TITLE in:title" --json number --jq length)"
+          if [ "$EXISTING" = "0" ]; then
+            gh issue create --title "$TITLE" --body-file reports/latest.md
+          else
+            echo "An open review issue already exists."
+          fi
