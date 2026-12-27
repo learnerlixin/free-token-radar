@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:42:31.410366+00:00",
+  "updated_at": "2026-12-27T07:41:06.594048+00:00",
   "sources": {
     "阿里云百炼": {
       "http_status": 200,
@@ -8,7 +8,7 @@
       "content_type": "text/html;charset=UTF-8",
       "sha256": "e1b3125aec8cf1621ed759203e7178e86717b7cfd514b796caf01368862d01be",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:22.761460+00:00",
+      "checked_at": "2026-12-27T07:40:55.591689+00:00",
       "url": "https://help.aliyun.com/zh/model-studio/",
       "change_detected": false
     },
@@ -18,9 +18,9 @@
       "content_type": "text/html",
       "sha256": "28fcacac9846ccf0901a72479b7440770a9daf3e795967e33089bdf752d4ff72",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:28.973820+00:00",
+      "checked_at": "2026-12-27T07:40:54.432266+00:00",
       "url": "https://api-docs.deepseek.com/",
-      "change_detected": true
+      "change_detected": false
     },
     "智谱 BigModel": {
       "http_status": 200,
@@ -28,9 +28,9 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "79b42c6efe0bb11bc0a6de5fe3b39c90d1b0e921451d7fa6bca0fe4e9cb1b8d2",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:21.226007+00:00",
+      "checked_at": "2026-12-27T07:40:53.192234+00:00",
       "url": "https://open.bigmodel.cn/dev/api",
-      "change_detected": true
+      "change_detected": false
     },
     "月之暗面 Kimi": {
       "http_status": 200,
@@ -38,9 +38,9 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "cd56fe6227321888f2a17c63d1269e44f1e9c3fb6c369b789a8924cc1542a22b",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:25.453743+00:00",
+      "checked_at": "2026-12-27T07:40:58.785824+00:00",
       "url": "https://platform.moonshot.cn/docs",
-      "change_detected": true
+      "change_detected": false
     },
     "火山方舟": {
       "http_status": 200,
@@ -48,7 +48,7 @@
       "content_type": "text/html; charset=UTF-8",
       "sha256": "4fb5d9f6127065118efd3861f07e31d53b0e1de213a4f05302dd391ceec6511d",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:25.877399+00:00",
+      "checked_at": "2026-12-27T07:40:59.359571+00:00",
       "url": "https://www.volcengine.com/docs/",
       "change_detected": false
     },
@@ -58,17 +58,17 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "2c014c8bb50673174471ade700156de371f661934b4aa92906d593d243cf2018",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:28.382042+00:00",
+      "checked_at": "2026-12-27T07:40:59.628410+00:00",
       "url": "https://platform.minimaxi.com/document/",
-      "change_detected": true
+      "change_detected": false
     },
     "腾讯混元": {
       "http_status": 200,
       "final_url": "https://cloud.tencent.com/document/product/1729",
       "content_type": "text/html; charset=utf-8",
-      "sha256": "39b9b3789bde7881af81ddca18fab2e2d118cb06d74909231135d84ab1063a6f",
+      "sha256": "36e47ba3b7daff0da63fa296c637ae36d62b0c5c7047141e6095f3e349f05e1a",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:24.406126+00:00",
+      "checked_at": "2026-12-27T07:40:56.416709+00:00",
       "url": "https://cloud.tencent.com/document/product/1729",
       "change_detected": true
     },
@@ -78,14 +78,14 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "65e4ba047206661b8bc27c3a97af9e5e2d5eef89e4d561f6553c7a03dff178c1",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:31.409837+00:00",
+      "checked_at": "2026-12-27T07:41:06.593339+00:00",
       "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/",
       "change_detected": false
     },
     "讯飞星火": {
       "http_status": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-26T07:42:27.058615+00:00",
+      "checked_at": "2026-12-27T07:40:58.102241+00:00",
       "url": "https://www.xfyun.cn/doc/spark/",
       "change_detected": false
     },
@@ -95,7 +95,7 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "7ca0139dc1985204ba477e22fe5a70161b502ddfd192545edcfc5b5cf8ada4bb",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:28.886800+00:00",
+      "checked_at": "2026-12-27T07:41:02.183608+00:00",
       "url": "https://docs.siliconflow.cn/",
       "change_detected": false
     },
@@ -105,7 +105,7 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "f7b9c853d6774e2bfe39307fbb5c6774eea6027bbfba8e6a81d3b2502a88e9b5",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:29.595421+00:00",
+      "checked_at": "2026-12-27T07:41:00.070203+00:00",
       "url": "https://www.modelscope.cn/docs",
       "change_detected": false
     },
@@ -115,7 +115,7 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "11bab60a1aca0bd0de7354bd4c33b0ad1d6dce5acc18535a6989a79c7ed4d986",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:28.522461+00:00",
+      "checked_at": "2026-12-27T07:40:59.645912+00:00",
       "url": "https://support.huaweicloud.com/",
       "change_detected": false
     },
@@ -127,7 +127,7 @@
       "candidate_evidence": [
         "Rate limits - Gemini API | Google AI Studio"
       ],
-      "checked_at": "2026-12-26T07:42:29.227369+00:00",
+      "checked_at": "2026-12-27T07:41:00.129535+00:00",
       "url": "https://ai.google.dev/gemini-api/docs/rate-limits",
       "change_detected": false
     },
@@ -143,7 +143,7 @@
         "Input and Output Token Rate Limits (ITPM / OTPM) In addition to the combined TPM limit, some organizations are also subject to separate per-minute limits on input tokens (ITPM) and output tokens (OTPM).",
         "For example, an OTPM limit caps how many completion tokens your organization can generate per minute, regardless of how many input tokens are sent."
       ],
-      "checked_at": "2026-12-26T07:42:29.091657+00:00",
+      "checked_at": "2026-12-27T07:40:59.803013+00:00",
       "url": "https://console.groq.com/docs/rate-limits",
       "change_detected": false
     },
@@ -151,7 +151,7 @@
       "http_status": 200,
       "final_url": "https://openrouter.ai/docs/api_reference/limits",
       "content_type": "text/html; charset=utf-8",
-      "sha256": "8db37ca54c10d72f77ca20bb80abe7b8240962ae96dc0695b42e3864b0b18aaa",
+      "sha256": "3035f3a9b4245500ad77a1ca6332972a1db726e3fcace1c3a51c4da037e5f3b8",
       "candidate_evidence": [
         "API Credit & Rate Limits - Handle 402 and 429 Errors Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.",
         "We do however have different rate limits for different models, so you can share the load that way if you do run into issues.",
@@ -159,7 +159,7 @@
         "GET /api/v1/credits Account-level Management API key or an org-admin / owner-created personal key Account-wide total_credits purchased and total_usage (remaining balance is total_credits - total_usage ).",
         "All monetary values in both responses are in USD ( 1 credit = $1 USD )."
       ],
-      "checked_at": "2026-12-26T07:42:29.725254+00:00",
+      "checked_at": "2026-12-27T07:41:00.313214+00:00",
       "url": "https://openrouter.ai/docs/limits",
       "change_detected": true
     },
@@ -175,7 +175,7 @@
         "Requests to frontier models that use prepaid credits receive higher rate limits .",
         "Yes No Edit page Report issue On this page Overview Pay with AI Gateway credits What are Neurons?"
       ],
-      "checked_at": "2026-12-26T07:42:29.180846+00:00",
+      "checked_at": "2026-12-27T07:41:00.182149+00:00",
       "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "change_detected": false
     },
@@ -188,7 +188,7 @@
         "Routing is powered by OpenRouter , the unified interface for LLMs trusted by millions: each request goes to a provider serving the model, and switches to another one automatically if it’s down or rate limited.",
         "PRO, Team and Enterprise include monthly credits to spend on compute and inference."
       ],
-      "checked_at": "2026-12-26T07:42:29.666291+00:00",
+      "checked_at": "2026-12-27T07:41:00.360681+00:00",
       "url": "https://huggingface.co/docs/inference-providers/",
       "change_detected": false
     },
@@ -198,7 +198,7 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "05ef36bace052d2bfdda07d531b55474f89a9db558c69802ea939e253b2f3d3f",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:29.357288+00:00",
+      "checked_at": "2026-12-27T07:41:00.423024+00:00",
       "url": "https://docs.github.com/en/github-models",
       "change_detected": false
     },
@@ -208,7 +208,7 @@
       "content_type": "text/html;charset=UTF-8",
       "sha256": "82c54862b140a6302b5896f461c03b0015bebed590f4cd38ed86c05168661ce8",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:29.501328+00:00",
+      "checked_at": "2026-12-27T07:41:00.872433+00:00",
       "url": "https://docs.nvidia.com/nim/",
       "change_detected": false
     },
@@ -218,7 +218,7 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "6d4f1e688336314cc24793978658fcc52f55cfea5b21e96ae39d033926300d02",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:29.899572+00:00",
+      "checked_at": "2026-12-27T07:41:00.560314+00:00",
       "url": "https://docs.mistral.ai/",
       "change_detected": false
     },
@@ -228,7 +228,7 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "c849cd0bac511a6f4aa843815311350881df3520512023efd33ba0f494b21b8d",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:29.788580+00:00",
+      "checked_at": "2026-12-27T07:41:00.610940+00:00",
       "url": "https://docs.cohere.com/",
       "change_detected": false
     },
@@ -240,7 +240,7 @@
       "candidate_evidence": [
         "Check whether you can claim API credits ."
       ],
-      "checked_at": "2026-12-26T07:42:30.153575+00:00",
+      "checked_at": "2026-12-27T07:41:00.754027+00:00",
       "url": "https://platform.openai.com/docs/pricing",
       "change_detected": false
     },
@@ -256,7 +256,7 @@
         "The Claude API has no free tier or self-serve trial, and new accounts don’t include free credits.",
         "To get started, do one of the following: Buy credits on the Billing page ( platform.claude.com/spending/billing ) in the Claude Console."
       ],
-      "checked_at": "2026-12-26T07:42:30.084110+00:00",
+      "checked_at": "2026-12-27T07:41:00.992649+00:00",
       "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
       "change_detected": false
     },
@@ -272,9 +272,9 @@
         "Rate limiting may occasionally occur with high request volumes or large bursts of traffic.",
         "Contract and model-specific limits Enterprise and Scale contracts: If you have an active Enterprise or Scale contract, your purchased rate limits stay in place until the contract expires."
       ],
-      "checked_at": "2026-12-26T07:42:30.340417+00:00",
+      "checked_at": "2026-12-27T07:41:01.297202+00:00",
       "url": "https://docs.together.ai/docs/rate-limits",
-      "change_detected": true
+      "change_detected": false
     },
     "Fireworks AI": {
       "http_status": 200,
@@ -282,9 +282,9 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "b0add5696d4f30bfe69a33b95fbc8b9f7c4f8bc57a5c1d8476a46f6f58f311c7",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:30.197246+00:00",
+      "checked_at": "2026-12-27T07:41:01.098300+00:00",
       "url": "https://docs.fireworks.ai/",
-      "change_detected": true
+      "change_detected": false
     },
     "SambaNova Cloud": {
       "http_status": 200,
@@ -292,9 +292,9 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "d34137a4f02a0e7a5bdb674b7b8dbcb2384b73bbaea2088f917782c00022bcc0",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:30.564119+00:00",
+      "checked_at": "2026-12-27T07:41:01.749591+00:00",
       "url": "https://docs.sambanova.ai/",
-      "change_detected": true
+      "change_detected": false
     },
     "AWS Bedrock": {
       "http_status": 200,
@@ -302,7 +302,7 @@
       "content_type": "text/html",
       "sha256": "ce4895d55f5675a33a1261d1b171f0a0877c910b3f8572ff22d7050d994f1ee3",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:30.402101+00:00",
+      "checked_at": "2026-12-27T07:41:01.474794+00:00",
       "url": "https://docs.aws.amazon.com/bedrock/",
       "change_detected": false
     },
@@ -312,7 +312,7 @@
       "content_type": "text/html",
       "sha256": "727a8c56c964edcb3a39ba02e43b47483a95117b7783285e27f6567bce8ad3af",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:30.349352+00:00",
+      "checked_at": "2026-12-27T07:41:01.492922+00:00",
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/",
       "change_detected": false
     },
@@ -322,7 +322,7 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "618fcb9ffb1694f8df335a0338fbfc101b889f7579e9781ba7d2162a4cd1b682",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:30.949229+00:00",
+      "checked_at": "2026-12-27T07:41:01.790918+00:00",
       "url": "https://replicate.com/pricing",
       "change_detected": false
     },
@@ -332,9 +332,9 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "fda1c923cf9e58626f6dbc6dd4dfdcefb6974bc1914da12773f19a04881096ab",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:30.609288+00:00",
+      "checked_at": "2026-12-27T07:41:01.931848+00:00",
       "url": "https://deepinfra.com/docs",
-      "change_detected": true
+      "change_detected": false
     },
     "Novita AI": {
       "http_status": 200,
@@ -346,9 +346,9 @@
         "Your agent still needs a valid API key and available credit when it makes a request.",
         "Billing Check credit, usage, and payment settings."
       ],
-      "checked_at": "2026-12-26T07:42:30.649675+00:00",
+      "checked_at": "2026-12-27T07:41:02.350091+00:00",
       "url": "https://novita.ai/docs",
-      "change_detected": true
+      "change_detected": false
     },
     "AI21 Labs": {
       "http_status": 200,
@@ -356,9 +356,9 @@
       "content_type": "text/html; charset=utf-8",
       "sha256": "8e39b381047e4519729416f8b55ee032a3415d38aff90dac86b01cbcdb425bb0",
       "candidate_evidence": [],
-      "checked_at": "2026-12-26T07:42:31.014321+00:00",
+      "checked_at": "2026-12-27T07:41:02.171858+00:00",
       "url": "https://docs.ai21.com/",
-      "change_detected": true
+      "change_detected": false
     },
     "Perplexity": {
       "http_status": 200,
@@ -368,14 +368,14 @@
       "candidate_evidence": [
         "Compare API pricing and check rate limits and usage tiers ."
       ],
-      "checked_at": "2026-12-26T07:42:31.209771+00:00",
+      "checked_at": "2026-12-27T07:41:02.296782+00:00",
       "url": "https://docs.perplexity.ai/",
-      "change_detected": true
+      "change_detected": false
     },
     "Lepton AI": {
       "http_status": null,
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_at": "2026-12-26T07:42:30.699091+00:00",
+      "checked_at": "2026-12-27T07:41:02.217690+00:00",
       "url": "https://www.lepton.ai/docs",
       "change_detected": false
     }
